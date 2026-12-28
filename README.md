@@ -1,6 +1,6 @@
 # Dashvizio — TeslaCam Viewer & Telemetry Studio
 
-**Your drive. Your data.**
+**Your drive. Your data. Your privacy.**
 
 Dashvizio is independent desktop software by AppsTeam for reviewing synchronized TeslaCam recordings and available driving telemetry locally on Windows. It is not affiliated with or endorsed by Tesla.
 
