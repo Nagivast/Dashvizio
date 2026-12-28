@@ -6,15 +6,15 @@ Dashvizio is independent desktop software by AppsTeam for reviewing synchronized
 
 - [Official website](https://dashvizio.com/)
 - [Product tour and demonstrations](https://dashvizio.com/#tour)
-- [Download Dashvizio Trial — 10 days free](https://github.com/Nagivast/Dashvizio/releases/tag/trial-v1.0.1)
+- [Download Dashvizio Trial — 10 days free](https://github.com/Nagivast/Dashvizio/releases/tag/trial-v1.0.2)
 - [Dashvizio Pro — US$10 one-time purchase](https://payhip.com/b/kJ8nq)
 - [Official YouTube channel](https://www.youtube.com/@DashvizioOfficial)
 
 ## Windows Trial
 
-The 10-day trial includes watermarked 4- or 6-camera playback where available, supported recorded telemetry in a redesigned Pro-style dashboard and 16 interface languages. The updated Trial also includes the Dashvizio application icon. No account, purchase or activation key is needed. Export and other paid capabilities are not included.
+The 10-day Trial includes watermarked local single-, four- or six-camera playback where compatible recordings are available, camera focus and fullscreen, supported recorded telemetry in a Pro-style dashboard, a selectable vehicle model and model-based energy-use estimate (not measured battery consumption), and 16 interface languages. Missing telemetry is shown as unavailable. Recording date, where inferred from a filename, is not independently verified. No account, purchase or activation key is needed. Export and other paid capabilities are not included.
 
-**Current release:** [Trial 1.0.1 for Windows x64](https://github.com/Nagivast/Dashvizio/releases/tag/trial-v1.0.1). Download the official ZIP and verify its SHA-256 from the release notes. The EXE is unsigned and Windows may show a security warning. Do not disable or bypass security protections. Tested on Windows 10 x64; native Windows 11 x64 has not been independently tested. A compatible installed Microsoft Edge WebView2 Evergreen Runtime, Media Foundation and Universal C Runtime are required. Existing Trial users should replace the EXE and UI files together while retaining their existing Trial state and remaining time. See the release notes and included README for full requirements and limitations.
+**Current release:** [Trial 1.0.2 for Windows x64](https://github.com/Nagivast/Dashvizio/releases/tag/trial-v1.0.2). Download the official ZIP and verify its SHA-256 from the release notes. The EXE is unsigned and Windows may show a security warning. Do not disable or bypass security protections. Tested on Windows 10 x64; native Windows 11 x64 has not been independently tested. A compatible installed Microsoft Edge WebView2 Evergreen Runtime, Media Foundation and Universal C Runtime are required. Existing Trial users should replace the EXE and UI files together while retaining their existing Trial state and remaining time. See the release notes and included README for full requirements and limitations.
 
 ## Dashvizio Pro 1.0.1 — current paid release
 
