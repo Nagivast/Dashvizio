@@ -29,6 +29,10 @@ The 10-day Trial includes watermarked local single-, four- or six-camera playbac
 
 The current paid release does not join separate recordings or export vertical 9:16 video. Longer combined recordings, improved multi-camera export, macOS and Virtual Ads remain in development. Pro is US$10 once; internet is required for activation and periodic verification. Activate using the Payhip **License Key**, not the SHA-256 file checksum. Windows 10 x64 and Windows 11 ARM64 x64 emulation tested; native Windows 11 x64 has not been independently tested. See the [product listing](https://payhip.com/b/kJ8nq) for full requirements.
 
+## Coming soon in Pro
+
+Country-selectable incident evidence packages for insurers and police are in development. The report language defaults to the application's selected language, with an independent export language choice. Guidance will use verified country-specific sources where available; requirements vary, and acceptance by an authority or insurer is not guaranteed. This feature is not included in the current paid release.
+
 ## Support and feedback
 
 Questions: [support@dashvizio.com](mailto:support@dashvizio.com). Please report the application version, Windows version, reproduction steps and a non-sensitive error message. Do not post license keys, raw recordings, license plates, faces, GPS coordinates, personal details or private logs in public issues.
